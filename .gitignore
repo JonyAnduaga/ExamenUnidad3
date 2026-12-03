@@ -1,0 +1,12 @@
+# Bytecode de Python
+__pycache__/
+*.pyc
+
+# Datasets generados y MNIST (se regeneran al ejecutar main.py)
+datos/
+
+# Modelos binarios pesados (superan el limite de GitHub, ej. random_forest.joblib = 226 MB)
+modelos/
+
+# CSV masivo de 1M de registros generado en ejecucion
+resultados/envios_segmentados.csv
